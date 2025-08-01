@@ -5,22 +5,28 @@
 }
 body {
     background-color: antiquewhite;
-    border-width: 1000px;
+background-size: 100% 500px;
+ width: 1550px;
+  height: 1070px;
 }
 h1 {
-    text-align: center;
+   text-align: center;
+    margin: 0px auto;
     color: rgb(31, 190, 143);
-    padding: 20px;
+    padding: 30px 680px;
 }
 .cards {
-    height: 200px;
-    width: 500px;
+    height: 300px;
+    width: 300px;
     display: flex;
+    padding: 20px 20px;
     grid-gap: 50px;
 }
 .image img {
-    padding: 10px;
-    margin: 2px;
+    background-size: 100% 400px;
+    padding: 10px 20px;
+    margin: 10px -10px;
+    
 }
  h4 {
     text-align: center;
@@ -33,4 +39,14 @@ h1 {
     grid-gap:100px;
     margin:60px auto;
     margin-left:170px;
+}
+@media  screen and (max-width:360px) {
+ .cards{
+    grid-template-columns: repeat(3,1fr);
+ }
+}
+@media(max-width:250px){
+    .cards{
+        grid-template-columns: repeat(1,1fr);
+    }
 }
